@@ -1,0 +1,110 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Noto Sans KR", Arial, sans-serif;
+  line-height: 1.5;
+  color: #1f2937;
+  background-color: #f8fafc;
+}
+
+.layout-container {
+  width: min(1100px, 92%);
+  margin: 0 auto;
+}
+
+.site-header {
+  background-color: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 0;
+}
+
+.brand-logo {
+  margin: 0;
+  font-size: 1.25rem;
+}
+
+.menu-list {
+  display: flex;
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.menu-list a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.site-main {
+  padding: 24px 0 40px;
+}
+
+.hero-banner {
+  background-color: #111827;
+  color: #ffffff;
+  border-radius: 10px;
+  margin-bottom: 24px;
+}
+
+.hero-banner .layout-container {
+  padding: 32px 20px;
+}
+
+.hero-title {
+  margin: 0 0 8px;
+  font-size: 1.5rem;
+}
+
+.hero-description {
+  margin: 0;
+}
+
+.section-title {
+  margin: 0 0 16px;
+  font-size: 1.2rem;
+}
+
+.content-card-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.content-card {
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 16px;
+}
+
+.card-title {
+  margin: 0 0 8px;
+  font-size: 1rem;
+}
+
+.card-text {
+  margin: 0;
+  color: #4b5563;
+}
+
+.site-footer {
+  border-top: 1px solid #e5e7eb;
+  background-color: #ffffff;
+}
+
+.site-footer .layout-container {
+  padding: 16px 0;
+}
